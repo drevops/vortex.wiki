@@ -1,3 +1,4 @@
+-- db_d8.star_wars.sql
 -- MySQL dump 10.16  Distrib 10.2.19-MariaDB, for Linux (x86_64)
 --
 -- Host: mariadb    Database: drupal

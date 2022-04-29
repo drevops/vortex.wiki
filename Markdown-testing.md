@@ -5,7 +5,6 @@
 | `APP`                                             | `/app`                                                                                                                                    ||
 | <a id="COMPOSE_PROJECT_NAME" name="COMPOSE_PROJECT_NAME">COMPOSE_PROJECT_NAME</a>                            | `your_site`                                                                                                                               ||
 | <a id="COMPOSE_PROJECT_NAME1" name="COMPOSE_PROJECT_NAME1"></a> COMPOSE_PROJECT_NAME                           | `your_site`                                                                                                                               ||
-
 | `DREVOPS_ALLOW_BDD_TESTS_FAIL`                    | `0`                                                                                                                                       ||
 | `DREVOPS_ALLOW_BE_LINT_FAIL`                      | `0`                                                                                                                                       ||
 | `DREVOPS_ALLOW_FE_LINT_FAIL`                      | `0`                                                                                                                                       ||

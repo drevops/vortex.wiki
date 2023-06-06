@@ -40,3 +40,4 @@ This Wiki is only used as a storage for files. Please refer to [README.md](https
 
 ![logo](https://github.com/drevops/drevops/assets/378794/fd23dc13-71a2-446a-9fd0-1023372df0b6)
 
+![drevops_logo](https://github.com/drevops/drevops/assets/378794/8760c73e-e868-438b-818a-8e7dea77fdd4)

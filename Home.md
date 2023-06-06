@@ -37,3 +37,6 @@ This Wiki is only used as a storage for files. Please refer to [README.md](https
 [[https://raw.githubusercontent.com/wiki/integratedexperts/drupal-dev/images/drevops_icons.png]]
 
 [[https://raw.githubusercontent.com/wiki/integratedexperts/drupal-dev/images/circleci_drevops.png]]
+
+![logo](https://github.com/drevops/drevops/assets/378794/fd23dc13-71a2-446a-9fd0-1023372df0b6)
+
